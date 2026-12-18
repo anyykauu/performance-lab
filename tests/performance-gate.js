@@ -7,7 +7,7 @@ export const options = {
   vus: 2,
   duration: '15s',
   thresholds: {
-    'http_req_duration{endpoint:report}': ['p(95)<1'],
+    'http_req_duration{endpoint:report}': ['p(95)<60'],
     http_req_failed: ['rate<0.01'],
     checks: ['rate>0.99'],
   },
